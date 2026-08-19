@@ -1,0 +1,137 @@
+
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    /* background-color: black; */
+    width: 100%;
+    height: 100%;
+}
+header{
+    /* background-color: aqua; */
+    height: 150px;
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+ul{
+    background-color: white;
+    height: 53%;
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+     border-radius: 10px;
+}
+section{
+    /* background-color: white; */
+    height: 100%;
+    width: 98%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+
+}
+
+.middle-head{
+    /* background-color: brown; */
+    height: 30%;
+    width: 45%;
+    font-size: 16px;
+    font-family: poppins,sans-serif;
+    color: gray;
+    display :flex;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style: none;
+}
+button{
+    background-color: green;
+    width: 120px;
+    height: 45px;
+    border-radius: 5px;
+    border: none;
+    font-size: 18px;
+}
+.hero-page{
+    /* background-color: blueviolet; */
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.dot{
+    /* background-color: aquamarine; */
+    height: 80vh;
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+}
+.firt-side{
+    /* background-color:burlywood; */
+    height: 70%;
+    width: 50%;
+
+}
+.second-logo{
+    /* background-color: beige; */
+    height: 90%;
+    width: 40%;
+    & img {
+        height: 100%;
+        width: 100%;
+    }
+}
+.not{
+    /* background-color: brown; */
+    height: 15vh;
+}
+.mot{
+    /* background-color: rosybrown; */
+    height:15vh ;
+
+}
+.first-box{
+    /* background-color: azure; */
+    height: 80px;
+}
+.mid-box{
+    /* background-color: beige; */
+    height: 60px;
+    
+}
+.last-box{
+    /* background-color: chocolate; */
+    height: 90px;
+    width: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+p{
+    font-size: 20px;
+}
+span{
+    font-family:Poppins, sans-serif;
+    font-Style:normal;
+    font-Weight:700px;
+
+Line-Height:32px;
+}
+.l-box{
+    background-color: green;
+    width: 155px;
+    height: 45px;
+    border-radius: 5px;
+    border: none;
+    font-size: 18px;
+}
+.main-body{
+    background-color: lawngreen;
+    height: 120vh;
+
+}
